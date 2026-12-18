@@ -13,6 +13,9 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"
+
+        // Pixel 9 (Tensor G4) is arm64; dropping other ABIs shrinks the APK a lot.
+        ndk { abiFilters += "arm64-v8a" }
     }
 
     buildTypes {
